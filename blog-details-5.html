@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIS Smart Cities Geodatabase Research | GeoMap Surveys</title>
+  <meta name="description" content="A spatial data study outlining geodatabase attributes standardization for municipal zoning maps and smart city GIS overlays.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  
+  <!-- Early theme application to avoid light flicker -->
+  <script src="assets/js/theme-toggle.js"></script>
+</head>
+<body class="bg-grid-pattern">
+
+  <!-- Header / Navigation -->
+  <header class="navbar-survey">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo-wrapper">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2v20M2 12h20" />
+            <circle cx="12" cy="12" r="4" />
+          </svg>
+        </div>
+        <div class="logo-text">GEOMAP<span>SURVEYS</span></div>
+      </a>
+      
+      <nav class="nav-menu">
+        <div class="nav-item">
+          <a href="#" class="nav-link-item">Home
+            <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <div class="nav-dropdown">
+            <a href="index.html" class="dropdown-link">Home Option 1</a>
+            <a href="home-2.html" class="dropdown-link">Home Option 2</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="about.html" class="nav-link-item">About</a>
+        </div>
+        <div class="nav-item">
+          <a href="services.html" class="nav-link-item">Services</a>
+        </div>
+        <div class="nav-item">
+          <a href="portfolio.html" class="nav-link-item">Portfolio</a>
+        </div>
+        <div class="nav-item">
+          <a href="blog.html" class="nav-link-item active">Blog</a>
+        </div>
+        <div class="nav-item">
+          <a href="contact.html" class="nav-link-item">Contact</a>
+        </div>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="rtl-toggle-btn" aria-label="Toggle RTL direction">RTL</button>
+        <button class="theme-toggle-btn" aria-label="Toggle theme">
+          <svg class="moon-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 18.36l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <a href="signup.html" class="btn-survey btn-survey-primary d-none d-sm-inline-flex" style="padding: 10px 20px;">Sign Up</a>
+        <button class="mobile-nav-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 class="page-title" style="font-size: 2.2rem; max-width: 800px; margin: 0 auto 16px;">GIS Geodatabase Alignment for Smart Cities</h1>
+      <div class="breadcrumb-list">
+        <span class="breadcrumb-item"><a href="index.html">Home</a></span>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-item"><a href="blog.html">Blog</a></span>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-item active">GIS Geodatabase Study</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Article Layout -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- Article Content -->
+        <div class="col-lg-8 gsap-reveal">
+          <img src="assets/images/services/gis.jpg" alt="GIS spatial geodatabase mapping display" class="w-100 mb-4" style="border-radius: 4px; height: 420px; object-fit: cover;">
+          <h2 class="mb-3">Standardizing Shapefile Metadata for Municipal Networks</h2>
+          <p class="mb-4">Geographic Information Systems (GIS) drive modern smart city operations, mapping water main coordinates, property tax boundaries, and public zoning limits. However, integrating survey files from separate private developers into a unified municipal geodatabase requires matching strict attribution schemas.</p>
+          
+          <h3 class="mb-3">The Data Challenge</h3>
+          <p class="mb-4">Private developers submit survey plats in CAD format using custom layers and local coordinate assumptions. Converting these datasets to ArcGIS shapefile formats often breaks attribute connectivity, leading to displaced utility vectors and zoning mismatches.</p>
+          
+          <h3 class="mb-3">The Standardized Solution</h3>
+          <p class="mb-4">We established an automated conversion pipeline mapping CAD layers to unified ESRI smart city schemas. Spatial datasets are projected onto state plane grids, and attributes are verified via database scripts, assuring coordinate alignments match existing infrastructure maps flawlessly.</p>
+
+          <h3 class="mb-3">Key Technical Protocols</h3>
+          <ul class="tech-checklist mb-4" style="padding-left: 0;">
+            <li class="tech-checklist-item">
+              <div class="tech-checklist-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="tech-checklist-text">
+                <strong>ESRI Geodatabase Schema Mapping</strong>
+                <span>Matching CAD point and polygon coordinates to regional GIS attribute tables.</span>
+              </div>
+            </li>
+            <li class="tech-checklist-item">
+              <div class="tech-checklist-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="tech-checklist-text">
+                <strong>Automated Topology Rules</strong>
+                <span>Running overlap checks and gap validation algorithms to verify property boundary integrity.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Sidebar Panel -->
+        <div class="col-lg-4 gsap-reveal">
+          <div class="sidebar-menu-card">
+            <h3 class="sidebar-menu-title">Article Info</h3>
+            <table class="table table-borderless" style="font-size: 0.9rem; color: var(--color-text);">
+              <tbody>
+                <tr>
+                  <td class="font-weight-bold" style="width: 120px; color: var(--color-secondary);">AUTHOR:</td>
+                  <td>Elaina Rogers, GISP</td>
+                </tr>
+                <tr>
+                  <td class="font-weight-bold" style="color: var(--color-secondary);">DATE:</td>
+                  <td>May 28, 2026</td>
+                </tr>
+                <tr>
+                  <td class="font-weight-bold" style="color: var(--color-secondary);">CATEGORY:</td>
+                  <td>GIS Analytics / Database</td>
+                </tr>
+                <tr>
+                  <td class="font-weight-bold" style="color: var(--color-secondary);">RIG TYPE:</td>
+                  <td>ArcGIS Enterprise Suite</td>
+                </tr>
+                <tr>
+                  <td class="font-weight-bold" style="color: var(--color-secondary);">TEST COORD:</td>
+                  <td>LAT: 34.0522° N | LNG: -118.2437° W</td>
+                </tr>
+                <tr>
+                  <td class="font-weight-bold" style="color: var(--color-secondary);">READ TIME:</td>
+                  <td>5 Min read</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="sidebar-contact-card">
+            <h3 class="sidebar-contact-title">Request Geodetic Proposal</h3>
+            <p class="sidebar-contact-desc">Submit legal property descriptions or coordinate requirements to get an engineering pricing quote.</p>
+            <a href="contact.html" class="btn-survey btn-survey-accent" style="width: 100%; justify-content: center;">Contact Surveyor</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer-survey">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-3 col-md-6">
+          <a href="index.html" class="footer-brand-logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2v20M2 12h20" />
+                <circle cx="12" cy="12" r="4" />
+              </svg>
+            </div>
+            <div class="logo-text">GEOMAP<span>SURVEYS</span></div>
+          </a>
+          <p class="footer-brand-desc">Geodetic surveyors certified in boundary, topographic terrain modeling, GPS tracking grids, and infrastructure staking.</p>
+          <div class="live-coords monospace" style="font-size: 0.8rem; color: var(--color-highlight); font-weight: 700; margin-bottom: 20px;">LAT: 34.052200° N | LNG: -118.243700° W</div>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-column-title">Geodetic Services</div>
+          <ul class="footer-links-list">
+            <li><a href="cadastral-surveys.html">Cadastral Boundary Surveys</a></li>
+            <li><a href="topographic-surveys.html">Topographic Contour Maps</a></li>
+            <li><a href="engineering-surveys.html">Engineering Layout Staking</a></li>
+            <li><a href="services.html">UAV Drone Mapping & LiDAR</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-column-title">Company Info</div>
+          <ul class="footer-links-list">
+            <li><a href="portfolio.html">Geospatial Portfolio</a></li>
+            <li><a href="services.html">Technology Stack & Rig</a></li>
+            <li><a href="contact.html">Proposal Form</a></li>
+            <li><a href="404.html">System Error page</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-column-title">Coordinate News</div>
+          <p class="footer-newsletter-text">Register your email to receive updates on cadastral software alignments, municipal zoning revisions, and UAV legal updates.</p>
+          <form class="footer-newsletter-form">
+            <input type="email" class="footer-newsletter-input" placeholder="Coordinate Email..." required>
+            <button type="submit" class="footer-newsletter-btn" aria-label="Subscribe">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom-bar">
+        <div class="footer-copyright">&copy; 2026 GeoMap Surveys Inc. Certified Geodetic Engineers. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="#">Security Protocol</a>
+          <a href="#">Boundary Disclaimer</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>

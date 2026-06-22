@@ -1,0 +1,105 @@
+/* Surveying & Land Mapping Firm - Dark Mode Stylesheet */
+
+html.dark-theme {
+  --color-primary: #F1F5F9;
+  --color-secondary: #94A3B8;
+  --color-accent: #38BDF8;
+  --color-highlight: #FBBF24;
+  --color-bg: #020617;
+  --color-surface: #0B1120;
+  --color-text: #E2E8F0;
+  --color-text-muted: #94A3B8;
+  --color-border: #1E293B;
+  --color-glass: rgba(11, 17, 32, 0.7);
+  --color-glass-border: rgba(255, 255, 255, 0.06);
+  --card-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Specific Dark Mode Enhancements */
+html.dark-theme h1,
+html.dark-theme h2,
+html.dark-theme h3,
+html.dark-theme h4,
+html.dark-theme h5,
+html.dark-theme h6 {
+  color: #FFFFFF;
+}
+
+html.dark-theme .logo-text {
+  color: #FFFFFF;
+}
+
+html.dark-theme .navbar-survey.scrolled {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Grid overlay background adjustment for dark theme */
+html.dark-theme .bg-grid-pattern {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+/* Button overrides for dark mode */
+html.dark-theme .btn-survey-primary {
+  background-color: var(--color-accent);
+  color: #020617;
+}
+
+html.dark-theme .btn-survey-primary:hover {
+  background-color: var(--color-highlight);
+  color: #020617;
+}
+
+html.dark-theme .btn-survey-secondary {
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+html.dark-theme .btn-survey-secondary:hover {
+  background-color: var(--color-text);
+  color: var(--color-bg);
+  border-color: var(--color-text);
+}
+
+/* Form controls in dark mode */
+html.dark-theme .survey-input,
+html.dark-theme .survey-textarea,
+html.dark-theme .survey-select {
+  background-color: #020617;
+  border-color: #1E293B;
+  color: #FFFFFF;
+}
+
+html.dark-theme .survey-input:focus,
+html.dark-theme .survey-textarea:focus,
+html.dark-theme .survey-select:focus {
+  border-color: var(--color-accent);
+  background-color: #0B1120;
+}
+
+/* HUD components visual adjustments */
+html.dark-theme .hero-coords-hud {
+  background-color: rgba(11, 17, 32, 0.9);
+  border-color: #1E293B;
+}
+
+html.dark-theme .project-meta-hud {
+  background-color: rgba(2, 6, 23, 0.95);
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+html.dark-theme .drone-hud-overlay {
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+/* Navigation Menu overrides */
+@media (max-width: 991px) {
+  html.dark-theme .nav-menu {
+    background-color: var(--color-surface);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.6);
+  }
+  
+  html.dark-theme .mobile-nav-toggle span {
+    background-color: #FFFFFF;
+  }
+}

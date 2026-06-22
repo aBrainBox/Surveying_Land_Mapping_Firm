@@ -1,1 +1,460 @@
-hello
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeoMap Surveys | Professional Surveying & Land Mapping Firm</title>
+  <meta name="description" content="Commercial-grade cadastral surveying, topographic mapping, engineering surveys, and geodetic drone services for developers, consultants, and government agencies.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  
+  <!-- Early theme application to avoid light flicker -->
+  <script src="assets/js/theme-toggle.js"></script>
+</head>
+<body class="bg-grid-pattern">
+
+  <!-- Header / Navigation -->
+  <header class="navbar-survey">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo-wrapper">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2v20M2 12h20" />
+            <circle cx="12" cy="12" r="4" />
+          </svg>
+        </div>
+        <div class="logo-text">GEOMAP<span>SURVEYS</span></div>
+      </a>
+      
+      <nav class="nav-menu">
+        <div class="nav-item">
+          <a href="#" class="nav-link-item active">Home
+            <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <div class="nav-dropdown">
+            <a href="index.html" class="dropdown-link active">Home Option 1</a>
+            <a href="home-2.html" class="dropdown-link">Home Option 2</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="about.html" class="nav-link-item">About</a>
+        </div>
+                <div class="nav-item">
+          <a href="services.html" class="nav-link-item">Services</a>
+        </div>
+                <div class="nav-item">
+          <a href="portfolio.html" class="nav-link-item">Portfolio</a>
+        </div>
+        <div class="nav-item">
+          <a href="blog.html" class="nav-link-item">Blog</a>
+        </div>
+        <div class="nav-item">
+          <a href="contact.html" class="nav-link-item">Contact</a>
+        </div>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="rtl-toggle-btn" aria-label="Toggle RTL direction">RTL</button>
+        <button class="theme-toggle-btn" aria-label="Toggle theme">
+          <svg class="moon-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 18.36l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <a href="signup.html" class="btn-survey btn-survey-primary d-none d-sm-inline-flex" style="padding: 10px 20px;">Sign Up</a>
+        <button class="mobile-nav-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-wrapper">
+    <div class="hero-coords-hud">
+      <div class="coords-hud-row"><span>GRID ZONE:</span> <span class="coords-hud-val">11S</span></div>
+      <div class="coords-hud-row"><span>DATUM:</span> <span class="coords-hud-val">NAD83</span></div>
+      <div class="coords-hud-row"><span>SYS CALIB:</span> <span class="coords-hud-val">SECURED</span></div>
+    </div>
+    
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="section-subtitle">Precision Geodetic Surveying</div>
+          <h1 class="hero-main-title">Engineering Trust Through <span>Spatial Accuracy</span></h1>
+          <p class="hero-desc">We deliver verified boundary surveys, high-definition topographic contours, and construction layout measurements using geodetic instruments and drone mapping.</p>
+          <div class="hero-cta-group">
+            <a href="contact.html" class="btn-survey btn-survey-primary">Request Survey Proposal</a>
+            <a href="services.html" class="btn-survey btn-survey-secondary">Explore Capabilities</a>
+          </div>
+          <div class="feature-badge-list">
+            <div class="feature-badge-item">
+              <div class="feature-badge-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div class="feature-badge-text">ALTA/NSPS Certified</div>
+            </div>
+            <div class="feature-badge-item">
+              <div class="feature-badge-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+              </div>
+              <div class="feature-badge-text">Sub-cm Precision</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="hero-visual-container">
+            <div class="hero-image-wrapper">
+              <img src="assets/images/hero/hero-bg.jpg" alt="Land Surveyor Total Station in Field" loading="lazy">
+              <div class="survey-crosshair"></div>
+              <div class="hud-ring"></div>
+              <div class="hud-marker-pin"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Stats Section -->
+  <section class="container gsap-reveal">
+    <div class="stats-bar-wrapper">
+      <div class="row">
+        <div class="col-md-3 col-6 border-end border-secondary border-opacity-25">
+          <div class="stat-box">
+            <div class="stat-number"><span class="stat-number-val" data-target="14200" data-suffix="+">0</span></div>
+            <div class="stat-label">Acres Surveyed</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 border-end border-secondary border-opacity-25">
+          <div class="stat-box">
+            <div class="stat-number"><span class="stat-number-val" data-target="1850" data-suffix="+">0</span></div>
+            <div class="stat-label">Projects Certified</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 border-end border-secondary border-opacity-25">
+          <div class="stat-box">
+            <div class="stat-number"><span class="stat-number-val" data-target="99" data-suffix=".9%">0</span></div>
+            <div class="stat-label">Staking Accuracy</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-box">
+            <div class="stat-number"><span class="stat-number-val" data-target="15" data-suffix="+">0</span></div>
+            <div class="stat-label">Years of geodetics</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services Overview -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-title-wrapper text-center">
+        <div class="section-subtitle" style="justify-content: center;">Services Grid</div>
+        <h2 class="section-title">Geospatial Services Matrix</h2>
+        <p class="section-desc mx-auto">Providing multi-disciplinary surveying and mapping solutions based on legal land boundaries, digital contour files, and infrastructure grids.</p>
+      </div>
+      
+      <div class="row g-4 gsap-stagger-container">
+        <div class="col-lg-4 col-md-6 gsap-stagger-item">
+          <div class="service-card">
+            <div class="service-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18" />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Cadastral Boundary Surveys</h3>
+            <p class="service-card-desc">Establishing legal boundaries, parcel subdivisions, and ALTA/NSPS title surveys for commercial acquisitions and land registry mapping.</p>
+            <a href="cadastral-surveys.html" class="service-card-link">Boundary Legal Details
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-6 gsap-stagger-item">
+          <div class="service-card">
+            <div class="service-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+              </svg>
+            </div>
+            <h3 class="service-card-title">Topographic Terrain Surveys</h3>
+            <p class="service-card-desc">Generating high-definition contour lines, digital elevation models, utility maps, and forest timber layouts for architectural planning.</p>
+            <a href="topographic-surveys.html" class="service-card-link">Contour Details
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-6 gsap-stagger-item">
+          <div class="service-card">
+            <div class="service-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2zM12 11v6M9 14h6" />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Geodetic Engineering Surveys</h3>
+            <p class="service-card-desc">Delivering bridge alignment layout, building construction staking, settlement structural monitoring, and finished as-built certifications.</p>
+            <a href="engineering-surveys.html" class="service-card-link">Construction Staking
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UAV / Drone mapping Callout -->
+  <section class="section-padding" style="background-color: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+    <div class="container">
+      <div class="tech-split-wrapper">
+        <div class="tech-visual-col gsap-reveal">
+          <div class="tech-visual-frame">
+            <img src="assets/images/services/drone.jpg" alt="Modern Mapping Drone Aerial Photogrammetry" loading="lazy">
+            <div class="drone-hud-overlay">
+              <div class="drone-hud-tag tr">HD ELEV: 154.2m</div>
+              <div class="drone-hud-tag bl">GNSS LOCK: 18 SV</div>
+              <div class="survey-crosshair"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="tech-info-col gsap-reveal">
+          <div class="section-subtitle">Autonomous Geodesy</div>
+          <h2 class="section-title" style="font-size: 2.25rem;">UAV Photogrammetry & LiDAR</h2>
+          <p class="section-desc">We combine fixed-wing and multirotor UAV drones carrying industrial LiDAR scanners to inspect terrain topography, rendering raw point clouds into coordinate-precise digital surface maps.</p>
+          
+          <div class="tech-checklist">
+            <div class="tech-checklist-item">
+              <div class="tech-checklist-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="tech-checklist-text">
+                <strong>Raw 3D Point Cloud Generation</strong>
+                <span>Over 1,000 mapping points captured per square meter for centimeter-level contour elevation maps.</span>
+              </div>
+            </div>
+            
+            <div class="tech-checklist-item">
+              <div class="tech-checklist-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="tech-checklist-text">
+                <strong>High-Resolution Orthomosaics</strong>
+                <span>Stitched orthorectified maps providing developer-ready spatial grids.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable Portfolio Grid -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-title-wrapper text-center">
+        <div class="section-subtitle" style="justify-content: center;">Portfolio</div>
+        <h2 class="section-title">Verified Spatial Deliverables</h2>
+        <p class="section-desc mx-auto">Review our land subdivision plats, corridor topographic maps, and infrastructural engineering monitoring projects.</p>
+      </div>
+      
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="cadastral">Cadastral</button>
+        <button class="filter-btn" data-filter="topographic">Topographic</button>
+        <button class="filter-btn" data-filter="engineering">Engineering</button>
+      </div>
+      
+      <div class="row portfolio-grid">
+        <div class="col-lg-6 portfolio-item-card" data-category="engineering">
+          <div class="project-img-wrapper">
+            <img src="assets/images/portfolio/proj1.jpg" alt="Highway alignment corridor structural staking" loading="lazy">
+            <div class="project-meta-hud">GPS STAT: 34°03'21\" N | 118°15'12\" W</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-cat">Engineering / Infrastructure</div>
+            <h3 class="project-card-title">Interstate Corridor Alignment Plat</h3>
+            <p class="project-card-desc">Geodetic construction layout and control point network tracking for a 12-mile highway corridor expansion.</p>
+            <a href="project-details.html" class="project-card-link">View Case File
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="col-lg-6 portfolio-item-card" data-category="cadastral">
+          <div class="project-img-wrapper">
+            <img src="assets/images/portfolio/proj2.jpg" alt="Boundary surveyor establishing subdivision corners" loading="lazy">
+            <div class="project-meta-hud">GPS STAT: 34°07'44\" N | 118°10'02\" W</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-cat">Cadastral / Legal</div>
+            <h3 class="project-card-title">Meridian Park Commercial Subdivision</h3>
+            <p class="project-card-desc">Boundary verification, legal descriptions, and subdivision parcel mapping for a 45-acre business park development.</p>
+            <a href="project-details.html" class="project-card-link">View Case File
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="col-lg-6 portfolio-item-card" data-category="topographic">
+          <div class="project-img-wrapper">
+            <img src="assets/images/portfolio/proj3.jpg" alt="Contour elevation terrain model output" loading="lazy">
+            <div class="project-meta-hud">GPS STAT: 34°12'09\" N | 118°22'41\" W</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-cat">Topographic / Drone</div>
+            <h3 class="project-card-title">Foothill Ridge Terrain DTM Map</h3>
+            <p class="project-card-desc">Aerial UAV LiDAR mapping and digital terrain modeling overlay representing 120 acres of mountainous canyon route.</p>
+            <a href="project-details.html" class="project-card-link">View Case File
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="col-lg-6 portfolio-item-card" data-category="engineering">
+          <div class="project-img-wrapper">
+            <img src="assets/images/portfolio/proj4.jpg" alt="Structural control network design blueprint" loading="lazy">
+            <div class="project-meta-hud">GPS STAT: 33°58'31\" N | 118°05'55\" W</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-cat">Engineering / Monitoring</div>
+            <h3 class="project-card-title">Municipal Viaduct Settlement Monitor</h3>
+            <p class="project-card-desc">Millimeter-level deformation analysis monitoring on support pillars during adjacent commercial excavating.</p>
+            <a href="project-details.html" class="project-card-link">View Case File
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical FAQ Section -->
+  <section class="section-padding bg-light" style="border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+    <div class="container">
+      <div class="section-title-wrapper text-center">
+        <div class="section-subtitle" style="justify-content: center;">Technical FAQ</div>
+        <h2 class="section-title">Surveying FAQs</h2>
+        <p class="section-desc mx-auto">Answers to core questions regarding ALTA surveys, geodetic datums, precision certifications, and municipal submittals.</p>
+      </div>
+      
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <div class="faq-header">
+            <span class="faq-question">What is the difference between a boundary survey and an ALTA/NSPS survey?</span>
+            <div class="faq-icon"></div>
+          </div>
+          <div class="faq-content">
+            <p class="faq-answer">A boundary survey locates legal property borders and corners. An ALTA/NSPS survey is a highly detailed, specialized boundary plat complying with rigorous national standards, mapping easements, rights-of-way, structural encroachments, utility infrastructure, and water features, typically required by title insurers and lenders during acquisitions.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <div class="faq-header">
+            <span class="faq-question">What instrumentation does your firm deploy for land measurements?</span>
+            <div class="faq-icon"></div>
+          </div>
+          <div class="faq-content">
+            <p class="faq-answer">We employ high-precision Leica robotic total stations (0.5-second angular resolution), Trimble dual-frequency RTK/GNSS GPS receivers tracking multi-constellation satellites, and terrestrial Leica LiDAR scanners. Drone mapping is conducted via fixed-wing UAVs carrying calibrated metric photogrammetry cameras and LiDAR payloads.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <div class="faq-header">
+            <span class="faq-question">How are geodetic datums selected and certified?</span>
+            <div class="faq-icon"></div>
+          </div>
+          <div class="faq-content">
+            <p class="faq-answer">We reference state plane coordinate systems tying boundaries to local geodetic monuments. Orthometric heights reference NAVD88 (North American Vertical Datum of 1988), and horizontal positioning conforms to NAD83 (North American Datum of 1983) with processing done via NGS OPUS algorithms for verified sub-centimeter accuracies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer-survey">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-3 col-md-6">
+          <a href="index.html" class="footer-brand-logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2v20M2 12h20" />
+                <circle cx="12" cy="12" r="4" />
+              </svg>
+            </div>
+            <div class="logo-text">GEOMAP<span>SURVEYS</span></div>
+          </a>
+          <p class="footer-brand-desc">Geodetic surveyors certified in boundary, topographic terrain modeling, GPS tracking grids, and infrastructure staking.</p>
+          <div class="live-coords monospace" style="font-size: 0.8rem; color: var(--color-highlight); font-weight: 700; margin-bottom: 20px;">LAT: 34.052200° N | LNG: -118.243700° W</div>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-column-title">Geodetic Services</div>
+          <ul class="footer-links-list">
+            <li><a href="cadastral-surveys.html">Cadastral Boundary Surveys</a></li>
+            <li><a href="topographic-surveys.html">Topographic Contour Maps</a></li>
+            <li><a href="engineering-surveys.html">Engineering Layout Staking</a></li>
+            <li><a href="services.html">UAV Drone Mapping & LiDAR</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-column-title">Company Info</div>
+          <ul class="footer-links-list">
+            <li><a href="portfolio.html">Geospatial Portfolio</a></li>
+            <li><a href="services.html">Technology Stack & Rig</a></li>
+            <li><a href="contact.html">Proposal Form</a></li>
+            <li><a href="404.html">System Error page</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-column-title">Coordinate News</div>
+          <p class="footer-newsletter-text">Register your email to receive updates on cadastral software alignments, municipal zoning revisions, and UAV legal updates.</p>
+          <form class="footer-newsletter-form">
+            <input type="email" class="footer-newsletter-input" placeholder="Coordinate Email..." required>
+            <button type="submit" class="footer-newsletter-btn" aria-label="Subscribe">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom-bar">
+        <div class="footer-copyright">&copy; 2026 GeoMap Surveys Inc. Certified Geodetic Engineers. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="#">Security Protocol</a>
+          <a href="#">Boundary Disclaimer</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>
