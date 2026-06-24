@@ -297,7 +297,8 @@ img {
   color: var(--color-text);
 }
 
-.dropdown-link:hover {
+.dropdown-link:hover,
+.dropdown-link.active {
   background-color: var(--color-bg);
   color: var(--color-accent);
   padding-left: 24px;
@@ -914,6 +915,7 @@ html[dir="rtl"] .tech-info-col .section-desc {
 
 /* FAQ Accordion Component */
 .faq-accordion {
+  width: 100%;
   max-width: 800px;
   margin: 0 auto;
 }
@@ -941,6 +943,7 @@ html[dir="rtl"] .tech-info-col .section-desc {
   font-size: 1.1rem;
   font-weight: 600;
   color: var(--color-primary);
+  margin: 0;
 }
 
 .faq-icon {
@@ -1889,6 +1892,30 @@ html[dir="rtl"] .tech-info-col .section-desc {
   
   .hero-split-content {
     padding: 60px 24px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-split-content .section-subtitle {
+    justify-content: center;
+  }
+
+  .hero-split-content .section-subtitle::after {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 2px;
+    background-color: var(--color-accent);
+  }
+
+  .hero-split-content .hero-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-split-content .hero-cta-group {
+    justify-content: center;
+    width: 100%;
   }
   
   .hero-split-image {
@@ -1968,7 +1995,7 @@ html[dir="rtl"] .tech-info-col .section-desc {
     display: none;
   }
   .auth-form-side {
-    padding: 40px 16px;
+    padding: 80px 16px 40px 16px;
   }
   .auth-glass-box {
     padding: 30px 20px;
@@ -1976,6 +2003,17 @@ html[dir="rtl"] .tech-info-col .section-desc {
   .auth-social-group {
     flex-direction: column;
     gap: 12px;
+  }
+  .auth-actions {
+    position: absolute;
+    top: 25px;
+    right: 20px;
+    padding: 0;
+    gap: 8px;
+  }
+  html[dir="rtl"] .auth-actions {
+    right: auto;
+    left: 20px;
   }
   .contact-form-panel {
     padding: 30px 20px;
@@ -2162,7 +2200,8 @@ html[dir="rtl"] .dropdown-link {
   transition: var(--transition-smooth);
 }
 
-html[dir="rtl"] .dropdown-link:hover {
+html[dir="rtl"] .dropdown-link:hover,
+html[dir="rtl"] .dropdown-link.active {
   padding-left: 20px;
   padding-right: 24px;
 }
@@ -2478,6 +2517,76 @@ html[dir="rtl"] .password-toggle-btn {
   width: 20px;
   height: 20px;
 }
+
+/* Remember Me & Forgot Password Row */
+.auth-options-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 24px;
+  font-size: 0.85rem;
+  font-family: var(--font-headings);
+  font-weight: 500;
+}
+
+.remember-me-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  user-select: none;
+}
+
+.remember-me-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 3px;
+  background-color: var(--color-surface);
+  cursor: pointer;
+  position: relative;
+  transition: var(--transition-smooth);
+}
+
+.remember-me-checkbox:checked {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.remember-me-checkbox:checked::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 5px;
+  width: 4px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.remember-me-label:hover {
+  color: var(--color-primary);
+}
+
+.remember-me-label:hover .remember-me-checkbox {
+  border-color: var(--color-accent);
+}
+
+.forgot-password-link {
+  color: var(--color-accent);
+  transition: var(--transition-smooth);
+}
+
+.forgot-password-link:hover {
+  color: var(--color-highlight);
+  text-decoration: underline;
+}
+
 
 
 
