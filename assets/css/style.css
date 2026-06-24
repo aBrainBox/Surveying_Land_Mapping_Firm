@@ -698,6 +698,17 @@ img {
   flex: 1;
 }
 
+.tech-info-col .section-desc {
+  text-align: left;
+  margin-left: 0;
+}
+
+html[dir="rtl"] .tech-info-col .section-desc {
+  text-align: right;
+  margin-right: 0;
+  margin-left: auto;
+}
+
 .tech-visual-frame {
   position: relative;
   border-radius: 8px;
@@ -891,6 +902,14 @@ img {
 
 .project-item-card:hover .project-card-link svg {
   transform: translateX(4px);
+}
+
+.project-card-link:hover {
+  color: var(--color-highlight) !important;
+}
+
+.project-card-link:hover svg {
+  transform: translateX(8px) !important;
 }
 
 /* FAQ Accordion Component */
@@ -1463,6 +1482,10 @@ img {
   flex-shrink: 0;
 }
 
+.pricing-card .btn-survey {
+  justify-content: center;
+}
+
 /* Team Grid */
 .team-card {
   background-color: var(--color-surface);
@@ -1883,6 +1906,42 @@ img {
   .hero-main-title {
     font-size: 2.5rem;
   }
+  
+  /* Center align Home Page 1 Hero headings and buttons on mobile/tab */
+  .hero-wrapper .col-lg-6:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .hero-wrapper .section-subtitle {
+    justify-content: center;
+  }
+  
+  .hero-wrapper .section-subtitle::after {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 2px;
+    background-color: var(--color-accent);
+  }
+  
+  .hero-wrapper .hero-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .hero-wrapper .hero-cta-group {
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .hero-wrapper .feature-badge-list {
+    justify-content: center;
+    width: 100%;
+  }
 }
 
 @media (max-width: 575px) {
@@ -1907,6 +1966,16 @@ img {
   }
   .auth-visual-side {
     display: none;
+  }
+  .auth-form-side {
+    padding: 40px 16px;
+  }
+  .auth-glass-box {
+    padding: 30px 20px;
+  }
+  .auth-social-group {
+    flex-direction: column;
+    gap: 12px;
   }
   .contact-form-panel {
     padding: 30px 20px;
@@ -2150,6 +2219,18 @@ html[dir="rtl"] .service-card:hover .service-card-link svg {
   transform: scaleX(-1) translateX(-4px);
 }
 
+html[dir="rtl"] .project-card-link svg {
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .project-item-card:hover .project-card-link svg {
+  transform: scaleX(-1) translateX(-4px);
+}
+
+html[dir="rtl"] .project-card-link:hover svg {
+  transform: scaleX(-1) translateX(-8px) !important;
+}
+
 html[dir="rtl"] .footer-newsletter-form {
   position: relative;
 }
@@ -2252,4 +2333,151 @@ html[dir="rtl"] .footer-newsletter-input {
   width: 18px;
   height: 18px;
 }
+
+/* Back to Top Button */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px) scale(0.9);
+  transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              visibility 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              background-color 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.back-to-top:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.25);
+  transform: translateY(-5px) scale(1.05);
+}
+
+/* Scroll progress SVG styling */
+.back-to-top-progress {
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 48px;
+  height: 48px;
+  pointer-events: none;
+  transform: rotate(-90deg); /* Start progress at the top center */
+}
+
+.back-to-top-progress circle {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.1s linear, stroke 0.3s ease;
+}
+
+.back-to-top:hover .back-to-top-progress circle {
+  stroke: var(--color-highlight);
+}
+
+/* Inner Up Arrow Icon */
+.back-to-top-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--color-primary);
+  z-index: 2;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.back-to-top:hover .back-to-top-icon {
+  color: var(--color-surface);
+  transform: translateY(-2px);
+}
+
+/* RTL Layout adjustment */
+html[dir="rtl"] .back-to-top {
+  right: auto;
+  left: 30px;
+}
+
+/* Auth Actions Wrapper (RTL & Theme toggles in top right corner) */
+.auth-actions {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 1000;
+}
+
+html[dir="rtl"] .auth-actions {
+  right: auto;
+  left: 30px;
+}
+
+/* Password input field toggle overlay button styling */
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper .survey-input {
+  padding-right: 48px;
+}
+
+html[dir="rtl"] .password-input-wrapper .survey-input {
+  padding-right: 14px;
+  padding-left: 48px;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+  z-index: 5;
+}
+
+html[dir="rtl"] .password-toggle-btn {
+  right: auto;
+  left: 14px;
+}
+
+.password-toggle-btn:hover {
+  color: var(--color-accent);
+}
+
+.password-toggle-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+
 

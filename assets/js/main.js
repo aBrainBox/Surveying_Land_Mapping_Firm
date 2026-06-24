@@ -230,4 +230,108 @@ document.addEventListener("DOMContentLoaded", () => {
       footerCoords.innerText = `LAT: ${lat}° N | LNG: ${lng}° W`;
     }, 3000);
   }
+
+  // 8. Back to Top Button with Scroll Progress Indicator
+  const createBackToTopBtn = () => {
+    if (document.querySelector(".back-to-top")) return;
+
+    const btn = document.createElement("button");
+    btn.className = "back-to-top";
+    btn.setAttribute("aria-label", "Back to top");
+
+    const svgNamespace = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(svgNamespace, "svg");
+    svg.setAttribute("class", "back-to-top-progress");
+    svg.setAttribute("width", "48");
+    svg.setAttribute("height", "48");
+    svg.setAttribute("viewBox", "0 0 48 48");
+
+    const circle = document.createElementNS(svgNamespace, "circle");
+    circle.setAttribute("cx", "24");
+    circle.setAttribute("cy", "24");
+    circle.setAttribute("r", "22");
+    
+    svg.appendChild(circle);
+    btn.appendChild(svg);
+
+    const arrowSvg = document.createElementNS(svgNamespace, "svg");
+    arrowSvg.setAttribute("class", "back-to-top-icon");
+    arrowSvg.setAttribute("viewBox", "0 0 24 24");
+    arrowSvg.setAttribute("fill", "none");
+    arrowSvg.setAttribute("stroke", "currentColor");
+    arrowSvg.setAttribute("stroke-width", "2.5");
+    arrowSvg.setAttribute("stroke-linecap", "round");
+    arrowSvg.setAttribute("stroke-linejoin", "round");
+
+    const polyline = document.createElementNS(svgNamespace, "polyline");
+    polyline.setAttribute("points", "18 15 12 9 6 15");
+
+    arrowSvg.appendChild(polyline);
+    btn.appendChild(arrowSvg);
+
+    document.body.appendChild(btn);
+
+    const strokeLength = 2 * Math.PI * 22; // ~138.23
+    circle.style.strokeDasharray = `${strokeLength} ${strokeLength}`;
+    circle.style.strokeDashoffset = strokeLength;
+
+    const updateScrollProgress = () => {
+      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+      
+      if (window.scrollY > 300) {
+        btn.classList.add("show");
+      } else {
+        btn.classList.remove("show");
+      }
+
+      if (scrollHeight > 0) {
+        const percentage = window.scrollY / scrollHeight;
+        const offset = strokeLength - (percentage * strokeLength);
+        circle.style.strokeDashoffset = offset;
+      } else {
+        circle.style.strokeDashoffset = strokeLength;
+      }
+    };
+
+    window.addEventListener("scroll", updateScrollProgress, { passive: true });
+    window.addEventListener("resize", updateScrollProgress, { passive: true });
+    updateScrollProgress();
+
+    btn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  };
+
+  createBackToTopBtn();
+
+  // 9. Password Visibility Toggle
+  const initPasswordToggles = () => {
+    const toggleBtns = document.querySelectorAll(".password-toggle-btn");
+    toggleBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const wrapper = btn.closest(".password-input-wrapper");
+        if (!wrapper) return;
+        const input = wrapper.querySelector("input");
+        if (!input) return;
+
+        const eyeIcon = btn.querySelector(".eye-icon");
+        const eyeOffIcon = btn.querySelector(".eye-off-icon");
+
+        if (input.type === "password") {
+          input.type = "text";
+          if (eyeIcon) eyeIcon.style.display = "none";
+          if (eyeOffIcon) eyeOffIcon.style.display = "block";
+        } else {
+          input.type = "password";
+          if (eyeIcon) eyeIcon.style.display = "block";
+          if (eyeOffIcon) eyeOffIcon.style.display = "none";
+        }
+      });
+    });
+  };
+
+  initPasswordToggles();
 });
