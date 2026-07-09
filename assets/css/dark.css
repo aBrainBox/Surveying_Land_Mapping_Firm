@@ -46,7 +46,7 @@ html.dark-theme .btn-survey-primary {
 }
 
 html.dark-theme .btn-survey-primary:hover {
-  background-color: var(--color-highlight);
+  background-color: var(--color-primary);
   color: #020617;
 }
 

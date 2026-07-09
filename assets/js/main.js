@@ -43,15 +43,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 1. Sticky Header
   const header = document.querySelector(".navbar-survey");
-  const handleScroll = () => {
-    if (window.scrollY > 50) {
-      header.classList.add("scrolled");
-    } else {
-      header.classList.remove("scrolled");
-    }
-  };
-  window.addEventListener("scroll", handleScroll);
-  handleScroll(); // Run once in case page starts scrolled
+  if (header) {
+    const handleScroll = () => {
+      if (window.scrollY > 50) {
+        header.classList.add("scrolled");
+      } else {
+        header.classList.remove("scrolled");
+      }
+    };
+    window.addEventListener("scroll", handleScroll);
+    handleScroll(); // Run once in case page starts scrolled
+  }
 
   // 2. Theme Toggle Controller
   const themeToggleBtns = document.querySelectorAll(".theme-toggle-btn");
